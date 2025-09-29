@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "mgr-1",
+      "role": "manager",
+      "name": "Manager One",
+      "email": "manager@zoomlion.com",
+      "passwordHash": "$2a$10$CwTycUXWue0Thq9StjUM0uJ8qQhKqZ4R3/1kq1g0YgUM2z8S0Z7s." 
+    },
+    {
+      "id": "op-1",
+      "role": "operator",
+      "name": "Tema Bay Operator",
+      "email": "operator@temabay.com",
+      "washingBay": "Tema Bay",
+      "passwordHash": "$2a$10$CwTycUXWue0Thq9StjUM0uJ8qQhKqZ4R3/1kq1g0YgUM2z8S0Z7s."
+    }
+  ],
+  "trips": []
+}
